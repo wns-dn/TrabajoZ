@@ -1,0 +1,52 @@
+@font-face {
+  font-family: 'MiFuente';
+  src: url('/fonts/Minecraft.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  height: 450px;
+  margin: 30px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  font-family: 'MiFuente', sans-serif;
+}
+
+p{
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+input, button {
+  margin: 8px 0;
+  padding: 10px;
+  font-size: 14px;
+  width: 70%;
+  height: 20px;
+  align-self: center;
+  font-family: 'MiFuente', sans-serif;
+}
+
+button {
+  width: 75%;
+  height: 40px;
+  background-color: #f18100dc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ee780a;
+}
+

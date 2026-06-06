@@ -1,0 +1,13 @@
+<form (ngSubmit)="login()">
+  <p>LOGIN</p>
+  <input type="text" [(ngModel)]="usuario" name="usuario" placeholder="Usuario" required>
+  <input type="password" [(ngModel)]="password" name="password" placeholder="Contraseña" required>
+  
+  <button type="submit">Entrar</button>
+  <button type="button" (click)="register()">Registrar</button>
+  <button type="button" (click)="mostrarTip()">Mostrar Tip de Minecraft</button>
+
+</form>
+
+<p *ngIf="mensaje">{{ mensaje }}</p>
+
